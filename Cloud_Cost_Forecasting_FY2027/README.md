@@ -47,14 +47,6 @@ All scenario assumptions (e.g. −10% optimisation, +15% growth) are in one cell
 
 Python · pandas · NumPy · SciPy · scikit-learn · Matplotlib
 
-## How to Run
-
-```bash
-git clone https://github.com/<username>/cloud-cost-forecasting-fy2027.git
-cd cloud-cost-forecasting-fy2027
-pip install -r requirements.txt
-jupyter notebook notebooks/cloud_infra_cost_forecasting_fy2027.ipynb
-```
 
 ## Data Note
 
