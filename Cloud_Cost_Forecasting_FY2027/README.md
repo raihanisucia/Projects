@@ -2,7 +2,7 @@
 
 Forecasting next year's cloud budget from only **7 months of billing data** across **30 products**, with three budget scenarios, an uncertainty range, and a cost-efficiency screening.
 
-![FY2027 budget scenarios](images/budget_scenarios.png)
+![FY2027 budget scenarios](Images/Budget_Scenarios.png)
 
 ## Problem
 
@@ -35,7 +35,7 @@ All scenario assumptions (e.g. −10% optimisation, +15% growth) are in one cell
 - **Segments:** 2 clear clusters among 23 stable products (silhouette 0.69).
 - **Anomalies:** 43 product-months flagged by robust z-score, 5 by Isolation Forest. These are screening signals, not verdicts.
 
-![Pareto of cost by product](images/pareto.png)
+![Pareto of cost by product](Images/Pareto_YTD_Cost_by_Product.png)
 
 ## Limitations & Next Steps
 
