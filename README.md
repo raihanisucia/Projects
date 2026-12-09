@@ -34,6 +34,7 @@ This repository contains projects developed through:
 
 - International Research Internship
 - Undergraduate Research
+- Internship Projects
 - Self Learning
 
 Each folder represents a major milestone in my academic and professional journey.
@@ -128,6 +129,21 @@ Worked on AI-driven cybersecurity initiatives within the Security Platform Divis
 ## 🤖 AI Projects
 
 This section showcases artificial intelligence projects developed to solve practical problems across healthcare, computer vision, and natural language processing. These projects demonstrate my experience in applying machine learning and deep learning techniques to real-world datasets, covering the complete workflow from data preparation and model development to evaluation and deployment concepts.
+
+### 📊 Featured Project: Cloud Cost Forecasting for FY2027 Budget Planning
+
+**Problem:** A digital-product division needed a 2027 cloud budget, but only had 7 months of billing data across 30 products, with no clear view of what drives cost or how risky a single forecast is.
+
+**Solution:** I built a Python analysis that backtests simple forecasting methods, produces Low / Base / High budget scenarios with a Monte-Carlo uncertainty range, groups products with K-Means, and flags unusual cost with anomaly detection.
+
+**Result:**
+- Top 5 products drive about **75%** of total cost, which tells the team where to focus optimisation.
+- A simple run-rate forecast beat a linear trend (**9.5% WAPE**), a good reminder that simple often wins on short data.
+- Budget range of roughly **−10% / +16%** around the base case, so decisions come with a clear risk band.
+
+**Tech:** Python · pandas · scikit-learn · SciPy · Matplotlib
+
+🔗 [View the full project](https://github.com/<username>/cloud-cost-forecasting-fy2027)
 
 ## Featured Projects
 
